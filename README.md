@@ -29,10 +29,9 @@ WooCommerce with software I wrote: a custom operations plugin, a credits/affilia
 its own commission writer, an internal command center for inventory, orders and payouts, and
 audit tooling that reconciles the money three ways before anyone gets paid.
 
-**KnockFiber** — Founder. A bilingual (EN/ES) multi-market recruiting platform for fiber
-door-to-door sales: 118 city pages, programmatic local SEO, a lead engine with automated
-speed-to-lead routing, and a crew dashboard that tracks installs and payouts across partner
-sales organizations.
+**KnockFiber** — Founder. An independent recruiting company for door-to-door fiber sales:
+one application, in English or Spanish, and a recruiter places reps, crews, blitz teams and
+agencies with partner sales organizations.
 
 **PeptiDex** — a structured peptide research reference.
 
